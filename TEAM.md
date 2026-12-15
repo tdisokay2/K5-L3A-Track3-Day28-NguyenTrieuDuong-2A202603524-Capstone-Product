@@ -1,20 +1,13 @@
-# Thành viên và phân công · Day 28 Track 3
+# Thông tin bài cá nhân · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Họ tên: Nguyễn Triều Dương · MSHV gốc: **2A202603524**.
+- Lớp: **L3**.
+- Mã dữ liệu trong TEAM.txt: **2A202603524**.
+- Bài cá nhân, một học viên thực hiện CP1–CP6 và vai P1–P5.
+- Giữ nguyên MSHV thật trong bảng và tên tệp `submission/INDIVIDUAL/2A202603524.md`. Bộ đọc thành viên của đề gốc chỉ nhận mã toàn chữ số nên không nhận dòng này; lệnh slice vẫn đọc đúng chữ số cuối 4.
 
 | Họ và tên | MSHV | Vai | Phần việc |
-| --- | --- | --- | --- |
-| | | | |
+|---|---|---|---|
+| Nguyễn Triều Dương | 2A202603524 | P1 | Kiêm P2–P5: hợp đồng, đo, quy lỗi, sửa sản phẩm, cổng, báo cáo và demo |
 
-| Mã | Vai | Dẫn chặng | Việc chính |
-| --- | --- | --- | --- |
-| P1 | Trưởng hợp đồng | CP1 (15–55′) | `starter/contracts.py`; mỗi ranh giới có ca đúng, thiếu, độc |
-| P2 | Trưởng đo | CP2, CP4 so cặp | `starter/full_chain.py`, `starter/compare.py`; mọi số có k, n, CI |
-| P3 | Trưởng quy lỗi | CP3 (90–125′) | `starter/attribution.py`; bảng nhãn trước/sau, lý do chọn chỗ sửa |
-| P4 | Trưởng sửa sản phẩm | CP4 (125–170′) | `product/*.py`; mỗi lỗi một commit, chạy lại `all` sau mỗi lỗi |
-| P5 | Trưởng hồ sơ và demo, điều phối | CP0, CP5, CP6 | `starter/readiness.py`, `READINESS.md`, `DEMO_SCRIPT.md`; giữ giờ và tag |
-
-Nhóm 4 người: P2 kiêm P5. Nhóm 3 người: P1 kiêm P3, P2 kiêm P5. Ở CP4, cả nhóm cùng đọc bảng quy lỗi; P4 sửa, một người khác đọc lại diff trước khi commit.
-
-Điền tệp này trước phút 15. Cột MSHV chỉ ghi chữ số: `submit-check` dùng nó để tìm `submission/INDIVIDUAL/<MSHV>.md` của từng người, và chữ số cuối chọn lát cắt phân tích cá nhân.
+Không thêm thành viên giả để thỏa điều kiện ≥ 3 người của bộ kiểm tra nhóm. Giữ nguyên run.py và các tệp FROZEN.
