@@ -1,6 +1,6 @@
 # Hồ sơ sẵn sàng · C-M3 · Nguyễn Triều Dương
 
-MSHV **2A202603524**, lớp **L3**, bài cá nhân.
+MSHV **2A202603524**, lớp **L3A**, bài cá nhân.
 
 ## Đo · con số có điều kiện
 

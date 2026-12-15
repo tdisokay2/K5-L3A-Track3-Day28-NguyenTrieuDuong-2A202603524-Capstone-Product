@@ -1,7 +1,7 @@
 # Báo cáo cá nhân · Day 28 Track 3 · C-M3
 
 - **Nguyễn Triều Dương · MSHV 2A202603524**.
-- **Lớp: L3**.
+- **Lớp: L3A**.
 - Hình thức: cá nhân, thực hiện toàn bộ CP1–CP6; mã sinh dữ liệu `2A202603524`.
 - Manifest SHA-256: `0eb65ae3d3e72d8860ca226f8f0f6cd40860bdb495b8103803fd5098343d5357`.
 - Manifest (8 ký tự đầu): `0eb65ae3`.
